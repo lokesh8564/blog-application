@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogger - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="frontend/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="home.html">📝 Blogger</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="home.html">🏠 Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">📖 Stories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">👤 Profile</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" id="logoutBtn">🚪 Logout</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Left Sidebar -->
+            <div class="col-lg-3 d-none d-lg-block">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <div class="text-center mb-3">
+                            <div class="profile-avatar">
+                                <span id="userInitials">U</span>
+                            </div>
+                            <h5 class="mt-2 mb-0" id="userName">User</h5>
+                            <small class="text-muted" id="userUsername">@username</small>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-around text-center">
+                            <div>
+                                <h6 class="mb-0">0</h6>
+                                <small class="text-muted">Posts</small>
+                            </div>
+                            <div>
+                                <h6 class="mb-0">0</h6>
+                                <small class="text-muted">Likes</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Feed -->
+            <div class="col-lg-6">
+                <!-- Create Post -->
+                <div class="card shadow-sm mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">What's on your mind?</h5>
+                        <form id="createPostForm">
+                            <textarea class="form-control mb-3" id="postContent" rows="3" placeholder="Share your thoughts..."></textarea>
+                            <button type="submit" class="btn btn-primary">📝 Post</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Posts Feed -->
+                <div id="postsContainer">
+                    <!-- Posts will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-3 d-none d-lg-block">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h6 class="card-title">📖 Stories</h6>
+                        <div id="storiesContainer">
+                            <p class="text-muted">No stories yet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="frontend/js/app.js"></script>
+</body>
+</html>
